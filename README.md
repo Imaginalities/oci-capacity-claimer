@@ -111,6 +111,10 @@ journalctl -u oci-claimer -f
 
 `Restart=on-failure` keeps the service running across crashes or reboots and stops it cleanly once the instance is created (exit code `0`).
 
+## License
+
+Licensed under the [GNU General Public License v3.0](LICENSE) (`GPL-3.0-only`) to stay compliant with the upstream repository's `LICENSE` file.
+
 ## Disclaimer
 
 Use at your own risk and stay within Oracle Cloud's terms of service and free-tier limits.
